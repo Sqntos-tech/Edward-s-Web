@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<!-- <html lang="en"> -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edward</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://kit.fontawesome.com/26d9ba7d24.js" crossorigin="anonymous"></script>
+</head>
+<body>
+   <section id="about-me">
+    <nav>
+        <div class="personal__logo">Edward Santos</div>
+        <ul class="nav__link--list">
+            <li class="nav__link">
+                <a href="#languages" class="
+                nav__link--anchor
+                link__hover-effect
+                link__hover-effect--black
+                ">Languages</a> 
+            </li>
+            <li class="nav__link">
+                <a href="#projects" class="
+                nav__link--anchor
+                link__hover-effect
+                link__hover-effect--black
+                ">Projects</a> 
+            </li>
+            <li class="nav__link">
+                <a href="mailto:edwardsantos1237@gmail.com" class="
+                nav__link--anchor
+                nav__link--anchor-primary
+                ">Contact</a> 
+            </li>
+        </ul>
+    </nav>
+    <div class=" flex flex-1">
+        <div class="about-me__info row">
+            <div class="about-me__info--container">
+                <figure class="about-me__picture--mask">
+                   <img src="edd.jpeg" class="about-me__picture" alt="Picture of me">
+                </figure>
+                <h1 class="about-me__info--title">Hey! Im <span class="text--purple">Edward Santos</span>&nbsp;<span class="wave">👋</span>
+                </h1>
+                <p class="about-me__info--para">I'm a <strong class="text--purple">frontend software engineer</strong> that is very excited to continue to learn and grow.</p>
+                <div class="about-me__links">
+                    <a href="" class="about-me__link">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="" class="about-me__link">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="" class="about-me__link">
+                        <i class="fa-regular fa-envelope"></i>
+                    </a>
+                    <a href="updated resume E.S .pdf" target="_blank" class="about-me__link">
+                        <i class="fa-solid fa-file-pdf"></i>
+                    </a>
+                </div>
+            </div>
+            <figure class="about-me__img--container">
+                <img src="undraw_programming_j1zw.svg" class="about-me__img" alt="">
+            </figure>
+        </div>
+    </div>
+   </section>
+   <section id="Languages">
+    <div class="container">
+        <div class="row">
+            <h1 class="section__title">This is my <span class="text--purple">technology stack</span></h1>
+            <div class="language__list">
+                <div class="language">
+                    <figure class="language__img--wrapper">
+                        <img src="data:image/png;base64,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" alt="" class="language__img">
+                    </figure>
+                    <span class="language__name">HTML</span> 
+                </div>
+                <div class="language">
+                    <figure class="language__img--wrapper">
+                        <img src="https://cdn.iconscout.com/icon/free/png-256/css-131-722685.png" alt="" class="language__img">
+                    </figure>
+                    <span class="language__name">CSS</span> 
+                </div>
+                <div class="language">
+                    <figure class="language__img--wrapper">
+                        <img src="https://cdn.iconscout.com/icon/free/png-256/javascript-1-225993.png" alt="" class="language__img">
+                    </figure>
+                    <span class="language__name">JavaScript</span> 
+                </div>
+                <div class="language">
+                    <figure class="language__img--wrapper">
+                        <img src="https://cdn.iconscout.com/icon/free/png-256/typescript-3521774-2945272.png" alt="" class="language__img">
+                    </figure>
+                    <span class="language__name">TypeScript</span> 
+                </div>
+                <div class="language">
+                    <figure class="language__img--wrapper">
+                        <img src="https://cdn.iconscout.com/icon/free/png-256/vue-282497.png" alt="" class="language__img">
+                    </figure>
+                    <span class="language__name">Vue</span> 
+                </div>
+                <div class="language">
+                    <figure class="language__img--wrapper">
+                        <img src="https://cdn.iconscout.com/icon/free/png-256/nuxt-dot-js-3628959-3030184.png" alt="" class="language__img">
+                    </figure>
+                    <span class="language__name">Nuxt</span> 
+                </div>
+                <div class="language">
+                    <figure class="language__img--wrapper">
+                        <img src="https://cdn.iconscout.com/icon/free/png-256/react-3-1175109.png" alt="" class="language__img">
+                    </figure>
+                    <span class="language__name">React</span> 
+                </div>
+                <div class="language">
+                    <figure class="language__img--wrapper">
+                        <img src="https://mobx.js.org/img/mobx.png" alt="" class="language__img">
+                    </figure>
+                    <span class="language__name">Mbox</span> 
+                </div>
+            </div> 
+        </div>
+    </div>
+   </section>
+   <section id="projects">
+    <div class="container">
+        <div class="row">
+            <h1 class="section__title">Here are some of my <span class="text--purple">projects</span></h1>
+            <ul class="project__list">
+                <li class="project">
+                    <div class="project__wrapper">
+                        <img src="undraw_car-repair_wski.svg" class="project__img" alt="car lift">
+                        <div class="project__description">
+                            <h3 class="project__description--title">Car repair project</h3>
+                            <h4 class="project__description--sub-title">
+                                Html, CSS, JavaScript, Vue, Vuex
+                            </h4>
+                            <p class="project__description--para">This is where we repair your car for a low price. You will be in and out with no problem. We are filled with certified tech that will be able to diag anything. We are excited to bring you in, build a good relationship with you and your vehicle. Thank you so much for trusting in us... we'll see you soon.         
+                            </p>
+                            <div class="project__description--links">
+                                <a href="https://www.github.com/yourlink" target="_blank" class="project__description--link">
+                                    <i class="fa-brands fa-github"></i>
+                                <a href="https://www.yourwebsite.com" class="project__description--link">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="project">
+                    <div class="project__wrapper">
+                        <img src="undraw_all-the-data_ijgn.svg" class="project__img" alt="car lift">
+                        <div class="project__description">
+                            <h3 class="project__description--title">Car repair project</h3>
+                            <h4 class="project__description--sub-title">
+                                Html, CSS, JavaScript, Vue, Vuex
+                            </h4>
+                            <p class="project__description--para">This is where we repair your car for a low price. You will be in and out with no problem. We are filled with certified tech that will be able to diag anything. We are excited to bring you in, build a good relationship with you and your vehicle. Thank you so much for trusting in us... we'll see you soon.         
+                            </p>
+                            <div class="project__description--links">
+                                <a href="https://www.github.com/yourlink" target="_blank" class="project__description--link">
+                                    <i class="fa-brands fa-github"></i>
+                                <a href="https://www.yourwebsite.com" class="project__description--link">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="project">
+                    <div class="project__wrapper">
+                        <img src="undraw_handshake-deal_nwk6.svg" class="project__img" alt="car lift">
+                        <div class="project__description">
+                            <h3 class="project__description--title">Dashboard</h3>
+                            <h4 class="project__description--sub-title">
+                                Html, CSS, JavaScript, Vue, Vuex
+                            </h4>
+                            <p class="project__description--para">This is where we repair your car for a low price. You will be in and out with no problem. We are filled with certified tech that will be able to diag anything. We are excited to bring you in, build a good relationship with you and your vehicle. Thank you so much for trusting in us... we'll see you soon.         
+                            </p>
+                            <div class="project__description--links">
+                                <a href="https://www.github.com/yourlink" target="_blank" class="project__description--link">
+                                    <i class="fa-brands fa-github"></i>
+                                <a href="https://www.yourwebsite.com" class="project__description--link">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+   </section>
+   <footer>
+    <div class="row footer__row">
+        <a href="#" class="footer__anchor">
+            <figure class="footer__logo">
+                <img src="ES-initails.avif" class="footer__logo--img" alt="">
+            </figure>
+            <span class="footer__logo--popper">
+                Top
+                <i class="fas fa-arrow-up"></i>
+            </span>
+        </a>
+        <div class="footer__social--list">
+            <a href="https://google.com" class="
+            footer__social--link
+            link__hover-effect
+            link__hover-effect--white
+            " target="_blank">GitHub</a>
+            <a href="https://google.com" class="
+            footer__social--link
+            link__hover-effect
+            link__hover-effect--white
+            " target="_blank">LinkedIn</a>
+            <a href="mailto:edwardsantos1237@gmail.com" class="
+            footer__social--link
+            link__hover-effect
+            link__hover-effect--white
+            " target="_blank">Email</a>
+            <a href="updated resume E.S .pdf" class="
+            footer__social--link
+            link__hover-effect
+            link__hover-effect--white
+            " target="_blank">Resume</a>
+        </div>
+        <div class="footer__copyright">Copyright © 2026 Edward Santos</div>
+    </div>
+   </footer>
+</body>
+</html>
